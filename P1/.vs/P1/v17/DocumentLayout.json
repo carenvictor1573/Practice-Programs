@@ -23,8 +23,8 @@
       "RelativeMoniker": "D:0:0:{327B0BD9-AE9C-43C3-9FDB-E9AD13456680}|P1\\P1.csproj|solutionrelative:p1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{327B0BD9-AE9C-43C3-9FDB-E9AD13456680}|P1\\P1.csproj|d:\\caren\\github\\practice-programs\\p1\\p1\\p1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{327B0BD9-AE9C-43C3-9FDB-E9AD13456680}|P1\\P1.csproj|solutionrelative:p1\\p1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{327B0BD9-AE9C-43C3-9FDB-E9AD13456680}|P1\\Practice programs.csproj|d:\\caren\\github\\practice-programs\\p1\\p1\\practice programs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{327B0BD9-AE9C-43C3-9FDB-E9AD13456680}|P1\\Practice programs.csproj|solutionrelative:p1\\practice programs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,9 +42,9 @@
               "Title": "StudentController.cs",
               "DocumentMoniker": "D:\\Caren\\github\\Practice-Programs\\P1\\P1\\Controllers\\StudentController.cs",
               "RelativeDocumentMoniker": "P1\\Controllers\\StudentController.cs",
-              "ToolTip": "D:\\Caren\\github\\Practice-Programs\\P1\\P1\\Controllers\\StudentController.cs*",
-              "RelativeToolTip": "P1\\Controllers\\StudentController.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
+              "ToolTip": "D:\\Caren\\github\\Practice-Programs\\P1\\P1\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "P1\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-30T13:49:53.447Z",
               "EditorCaption": ""
@@ -59,21 +59,19 @@
               "RelativeToolTip": "P1\\Classes\\Student.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T13:32:25.916Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-30T13:32:25.916Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "P1",
-              "DocumentMoniker": "D:\\Caren\\github\\Practice-Programs\\P1\\P1\\P1.csproj",
-              "RelativeDocumentMoniker": "P1\\P1.csproj",
-              "ToolTip": "D:\\Caren\\github\\Practice-Programs\\P1\\P1\\P1.csproj",
-              "RelativeToolTip": "P1\\P1.csproj",
+              "Title": "P1.csproj",
+              "DocumentMoniker": "D:\\Caren\\github\\Practice-Programs\\P1\\P1\\Practice programs.csproj",
+              "RelativeDocumentMoniker": "P1\\Practice programs.csproj",
+              "ToolTip": "D:\\Caren\\github\\Practice-Programs\\P1\\P1\\Practice programs.csproj",
+              "RelativeToolTip": "P1\\Practice programs.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-30T13:08:36.703Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-30T13:08:36.703Z"
             },
             {
               "$type": "Document",
@@ -85,8 +83,7 @@
               "RelativeToolTip": "P1\\Classes\\Employee.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T13:08:54.156Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-30T13:08:54.156Z"
             },
             {
               "$type": "Document",
@@ -98,8 +95,7 @@
               "RelativeToolTip": "P1\\Controllers\\EmployeeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T11:55:02.739Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-30T11:55:02.739Z"
             },
             {
               "$type": "Document",
@@ -111,8 +107,7 @@
               "RelativeToolTip": "P1\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T11:54:01.899Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-30T11:54:01.899Z"
             }
           ]
         }

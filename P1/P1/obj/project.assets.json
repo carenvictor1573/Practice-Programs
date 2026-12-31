@@ -14,9 +14,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Caren\\github\\Practice-Programs\\P1\\P1\\P1.csproj",
-      "projectName": "P1",
-      "projectPath": "D:\\Caren\\github\\Practice-Programs\\P1\\P1\\P1.csproj",
+      "projectUniqueName": "D:\\Caren\\github\\Practice-Programs\\P1\\P1\\Practice programs.csproj",
+      "projectName": "Practice programs",
+      "projectPath": "D:\\Caren\\github\\Practice-Programs\\P1\\P1\\Practice programs.csproj",
       "packagesPath": "C:\\Users\\cvictor\\.nuget\\packages\\",
       "outputPath": "D:\\Caren\\github\\Practice-Programs\\P1\\P1\\obj\\",
       "projectStyle": "PackageReference",

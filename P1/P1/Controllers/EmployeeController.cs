@@ -34,6 +34,22 @@ namespace P1.Controllers
         public IActionResult Form([FromForm] Employee emp)
         {
             return Content("Employee Id:" + emp.Id + ",Employee Name:" + emp.Name + ",Email:" + emp.Email + ",Salary:" + emp.Salary);
-        }             
+        }
+
+        //jsonlist
+        [HttpPost]
+        [Route("employee/jsonlist")]
+        public IActionResult Jsonlist([FromBody]List<Employee> emp)
+        {
+            return Ok(emp);
+        }
+
+        //formlist
+        [HttpPost]
+        [Route("employee/formlist")]
+        public IActionResult FormList([FromForm] List<Employee> emp)
+        {
+            return Ok(emp);
+        }
     }
 }
